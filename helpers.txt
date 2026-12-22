@@ -1,0 +1,11 @@
+pip install -r requirements.txt
+streamlit run {name_of_the_file.py}
+
+
+dir - to list the files & folders {i.e if the folder is different then we can use this dir command to navigate to that folder}
+cd - change directory {This function will redirect to folder where our folder need to be fecthed}
+cd.. Go back to original folder 
+cls - to clear the terminal 
+
+
+git init {emplty space/ folder where we can multiple version of the code}
